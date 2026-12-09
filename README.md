@@ -190,7 +190,7 @@ These projects are for **education and defensive security purposes only**.
 ## 👤 Author
 
 *MOHAMMAD DANISH*
-[GH RAISONI COLLEGE OF ENGINEERING] · [B.TECH and 4TH YEAR]
+[GH RAISONI COLLEGE OF ENGINEERING] · [DEGREE:B.TECH and YEAR:4TH YEAR]
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://linkedin.com/in/<your-handle>)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?logo=github)](https://github.com/<your-username>)
